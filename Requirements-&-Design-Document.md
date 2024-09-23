@@ -50,7 +50,8 @@ the software such as:
 - Policy and Regulation
  -->
 
-## Functional requirements
+## Requirements
+### Functional requirements
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
 - Describe engineering algorithms and business rules to be used in general terms  
@@ -61,7 +62,7 @@ the software such as:
 - Requirements Traceability Matrix: A Requirements Traceability Matrix (RTM) helps track the requirements and features of the software throughout the software process.
 -->
 
-## Non-functional requirements
+### Non-functional requirements
 
 #### Security
 
@@ -72,7 +73,7 @@ Reference links:
 - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/concepts-security
 -->
 
-### Availability and reliability
+#### Availability and reliability
 
 <!-- TODO: describe 5 non functional requirements for system availability, which is the time when the application must be available for use and times that are most acceptable for maintenance; and for system reliability, which is the probability that the system will operate without failure over a specified time period. Reliability aims to minimize system failures and downtime, while availability aims to maximize operational time.
 
@@ -86,7 +87,7 @@ Reference links:
 
 -->
 
-### Recoverability
+#### Recoverability
 
 <!-- TODO: describe 5 non functional requirements for system recoverability, which is the ability to restore the system to a specified operational level after a disaster or other failure. Recoverability aims to minimize the time and data lost during a system failure.
 
@@ -96,7 +97,7 @@ Reference links:
 - PostgreSQL: https://learn.microsoft.com/en-us/azure/reliability/reliability-postgresql-flexible-server
 -->
 
-### Business Continuity
+#### Business Continuity
 
 <!-- TODO: describe 5 non functional requirements for business continuity, which is the ability of an organization to maintain essential functions during, as well as after, a disaster has occurred. Business continuity aims to minimize the impact of a disaster on the organization.
 
@@ -104,7 +105,7 @@ Reference links:
 - Business Continuity Management Program: https://learn.microsoft.com/en-us/azure/reliability/business-continuity-management-program
 -->
 
-### Cost management
+#### Cost management
 
 <!-- TODO: describe 5 non functional requirements for cost management, which is the process of planning and controlling the budget of a project or business. Cost management aims to minimize the cost of the project or business.
 
@@ -114,7 +115,7 @@ Reference links:
 - PostgreSQL: https://azure.microsoft.com/en-us/pricing/details/postgresql/flexible-server/
 -->
 
-### System maintenance and support
+#### System maintenance and support
 
 <!-- TODO: describe 5 non functional requirements for system maintenance and support, which is the process of maintaining and supporting the system for end users in production. System maintenance and support aims to minimize the time and effort required to maintain and support the system.
 
