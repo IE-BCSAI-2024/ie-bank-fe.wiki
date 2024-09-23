@@ -1,5 +1,7 @@
 ## Introduction
 
+### General System Description
+
 <!-- TODO: Provide a Product Description.
 
 - Describe why the software (or upgrade) is being developed,  
@@ -10,8 +12,10 @@ This section should also summarize the decision to develop software of a particu
 For some software types, certain sections are not applicable
  -->
 
+### System Context
 
-## Assumptions and Constrains
+<!-- TODO: Describe the context where this software product will run. Does it require other software? Expected number of users? Any other context relevant for the document
+ -->
 
 ### Assumptions
 
@@ -44,13 +48,6 @@ the software such as:
 - Handling of Security Requirements (if any)  
 - Potential Risks 
 - Policy and Regulation
- -->
-
-## General System Description
-
-### System Context
-
-<!-- TODO: Describe the functions of each component and identify the respective interfaces (frontend, backend, database)
  -->
 
 ## Functional requirements
