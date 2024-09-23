@@ -190,7 +190,7 @@ Describe the purpose of each environments and the components they are made of.
 <!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
 -->
 
-## Software Quality Assurance (SQA) requirements
+## Software Quality Assurance (SQA)
 
 ### Test plan
 
