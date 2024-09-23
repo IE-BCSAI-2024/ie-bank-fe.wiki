@@ -53,36 +53,6 @@ the software such as:
 <!-- TODO: Describe the functions of each component and identify the respective interfaces (frontend, backend, database)
  -->
 
-### Infrastructure Architecture design
-
-<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
-
-Reference links:
-- Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
-- Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
-- Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
-- Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
-- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
-- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
--->
-
-### GUI mockups
-<!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
-
-There should be a mockup for every different view in the application
--->
-
-### Environments design
-
-<!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
-
-Describe the purpose of each environments and the components they are made of.
--->
-
-### Release strategy
-
-<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
--->
 ## Functional requirements
 
 <!-- TODO: describe 20 functional requirements. These requirements should describe high-level business functions performed by the system. Each requirement should be uniquely numbered and identified for traceability.  
@@ -188,6 +158,39 @@ Reference links:
 ### Data flow diagram
 
 <!-- TODO: Add a data flow diagram that represents the data flow of the system. -->
+
+## Design
+
+### Infrastructure Architecture design
+
+<!-- TODO: Draw a diagram that depicts the infrastructure architecture design of the system for each environment. Below, provide a description of all the necessary components, include a description of the configuration that will be enabled for each infrastructure component.
+
+Reference links:
+- Basic web application: https://learn.microsoft.com/en-us/azure/architecture/web-apps/app-service/architectures/basic-web-app
+- Scalable web and mobile applications using Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/architecture/solution-ideas/articles/scalable-web-and-mobile-applications-using-azure-database-for-postgresql
+- Azure Well-Architected Framework perspective on Azure App Service (Web Apps): https://learn.microsoft.com/en-us/azure/well-architected/service-guides/app-service-web-apps
+- Azure Well-Architected Framework review - Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/well-architected/service-guides/postgresql
+- Azure App Service: https://learn.microsoft.com/en-us/azure/app-service/overview
+- Azure Database for PostgreSQL: https://learn.microsoft.com/en-us/azure/postgresql/flexible-server/service-overview
+-->
+
+### GUI mockups
+<!-- TODO: Provide sketches of how the User Interface would be structured, along with any styling details(fonts, color palette, etc).
+
+There should be a mockup for every different view in the application
+-->
+
+### Environments design
+
+<!-- TODO: Describe the environments the proposed system requires: local development environment, cloud  development environment and user acceptance test environment.
+
+Describe the purpose of each environments and the components they are made of.
+-->
+
+### Release strategy
+
+<!-- TODO: Describe how you have designed your release strategy. Include a description of the elements you need in order to deploy your code and infrastructure to each of the environments you have defined.
+-->
 
 ## Software Quality Assurance (SQA) requirements
 
